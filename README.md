@@ -4,7 +4,7 @@ There are some dragonfly dockers maintained in this repository, all based on ubu
 your base ubuntu version). Dockers built here are available from https://docker.dragonfly.co.nz. The dockers
 are:
 
-1. `dragonfly-base` - Based on ubuntu, with New Zealand localisation and a deployhub user 
+1. `dragonfly-base` - Based on ubuntu, with New Zealand localisation 
 2. `dragonfly-tidyverse` - A basic R docker containing the recommended R packages and 
     R packages from the tidyverse
 3.  `dragonfly-reports` - The tidyverse, latex, and enough R packages to process basic 
